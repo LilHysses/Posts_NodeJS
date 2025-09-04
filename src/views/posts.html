@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Posts</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Posts</h2>
+        <form method="POST" action="/posts">
+            <input name="p_title" placeholder="Title" required>
+            <textarea name="p_content" placeholder="Content" required></textarea>
+            <button>Post</button>
+        </form>
+        <a href="/logout">Logout</a>
+        <hr>
+        <div id="posts"></div>
+    </div>
+    <script src="/js/posts.js"></script>
+</body>
+</html>
